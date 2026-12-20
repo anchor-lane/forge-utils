@@ -13,3 +13,11 @@ export function toKebabCase(name: string): string {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 }
+
+/**
+ * Whether `name` is a valid Kubernetes DNS-1123 label (what Forge accepts as a service name):
+ * 1-63 characters, lowercase letters, digits and '-', starting and ending with a letter or digit.
+ */
+export function isDnsLabel(name: string): boolean {
+  return name.length <= 63 && /^[a-z0-9]([-a-z0-9]*[a-z0-9])?$/.test(name);
+}
