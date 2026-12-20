@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: forge-utils
+  description: "forge-utils"
+  annotations:
+    github.com/project-slug: dev-forge-tiger/forge-utils
+    backstage.io/techdocs-ref: dir:.
+  tags: [typescript, library, npm]
+  links:
+    - url: https://github.com/dev-forge-tiger/forge-utils/releases
+      title: Releases and changelog
+spec:
+  type: library
+  lifecycle: experimental
+  owner: group:platform
+  system: forge

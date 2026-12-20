@@ -1,0 +1,6 @@
+site_name: forge-utils
+site_description: "forge-utils"
+nav:
+  - Overview: index.md
+plugins:
+  - techdocs-core
