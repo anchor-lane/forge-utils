@@ -1,6 +1,6 @@
-# @anchor-lane/forge-utils
+# @anchor-lane/utils
 
-forge-utils
+utils
 
 A TypeScript library created from the Forge `ts-library` golden path. Owned by
 `platform`, part of the `forge` system. Published to GitHub Packages
@@ -25,11 +25,11 @@ GitHub Packages needs a token even to install, and must know which registry serv
 Then:
 
 ```sh
-pnpm add @anchor-lane/forge-utils
+pnpm add @anchor-lane/utils
 ```
 
 ```ts
-import { toKebabCase } from '@anchor-lane/forge-utils';
+import { toKebabCase } from '@anchor-lane/utils';
 ```
 
 ## Releases

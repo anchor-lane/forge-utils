@@ -1,6 +1,6 @@
-# @anchor-lane/forge-utils
+# @anchor-lane/utils
 
-forge-utils
+utils
 
 A TypeScript library created from the Forge `ts-library` golden path. Owner: `platform`.
 Docs: TechDocs in the portal (`docs/`), including how to install it from GitHub Packages.
@@ -35,7 +35,7 @@ publish by hand and never edit `version` in `package.json`.
 ```
 
 `NODE_AUTH_TOKEN` is a token with `read:packages` (in GitHub Actions: `secrets.GITHUB_TOKEN`
-with `permissions: { packages: read }`). Then `pnpm add @anchor-lane/forge-utils`.
+with `permissions: { packages: read }`). Then `pnpm add @anchor-lane/utils`.
 
 ## Layout
 
