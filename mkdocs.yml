@@ -1,5 +1,5 @@
-site_name: forge-utils
-site_description: "forge-utils"
+site_name: utils
+site_description: "utils"
 nav:
   - Overview: index.md
 plugins:

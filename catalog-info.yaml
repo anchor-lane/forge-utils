@@ -1,14 +1,14 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: forge-utils
-  description: "forge-utils"
+  name: utils
+  description: "utils"
   annotations:
-    github.com/project-slug: anchor-lane/forge-utils
+    github.com/project-slug: anchor-lane/utils
     backstage.io/techdocs-ref: dir:.
   tags: [typescript, library, npm]
   links:
-    - url: https://github.com/anchor-lane/forge-utils/releases
+    - url: https://github.com/anchor-lane/utils/releases
       title: Releases and changelog
 spec:
   type: library
