@@ -1,5 +1,5 @@
 # Calls the platform library pipeline (ADR 0010): lint, test and build on every run; on main,
-# semantic-release publishes @dev-forge-tiger/forge-utils to GitHub Packages
+# semantic-release publishes @anchor-lane/forge-utils to GitHub Packages
 # from the Conventional Commits since the last release. Keep this file a thin caller.
 name: ci
 
@@ -10,5 +10,5 @@ on:
 
 jobs:
   ci:
-    uses: MohitSG96/forge/.github/workflows/reusable-library-ci.yml@lib-v1
+    uses: anchor-lane/anchorlane/.github/workflows/reusable-library-ci.yml@lib-v1
     permissions: { contents: write, packages: write }
