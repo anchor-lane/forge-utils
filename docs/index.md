@@ -2,8 +2,8 @@
 
 utils
 
-A TypeScript library created from the Forge `ts-library` golden path. Owned by
-`platform`, part of the `forge` system. Published to GitHub Packages
+A TypeScript library created from the Anchorlane `ts-library` golden path. Owned by
+`platform`, part of the `anchor` system. Published to GitHub Packages
 (`https://npm.pkg.github.com`) as ESM with type declarations.
 
 ## Install

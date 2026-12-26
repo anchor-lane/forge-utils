@@ -15,7 +15,7 @@ export function toKebabCase(name: string): string {
 }
 
 /**
- * Whether `name` is a valid Kubernetes DNS-1123 label (what Forge accepts as a service name):
+ * Whether `name` is a valid Kubernetes DNS-1123 label (what Anchorlane accepts as a service name):
  * 1-63 characters, lowercase letters, digits and '-', starting and ending with a letter or digit.
  */
 export function isDnsLabel(name: string): boolean {

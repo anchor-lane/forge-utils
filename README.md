@@ -2,7 +2,7 @@
 
 utils
 
-A TypeScript library created from the Forge `ts-library` golden path. Owner: `platform`.
+A TypeScript library created from the Anchorlane `ts-library` golden path. Owner: `platform`.
 Docs: TechDocs in the portal (`docs/`), including how to install it from GitHub Packages.
 
 ## Develop
